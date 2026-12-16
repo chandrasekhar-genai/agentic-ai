@@ -17,7 +17,7 @@ jobs:
       run:
         working-directory: terraform-pr-review-agent
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -29,7 +29,7 @@ jobs:
   action:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - uses: ./terraform-pr-review-agent
         with:
           plan-json: terraform-pr-review-agent/examples/plan.json
